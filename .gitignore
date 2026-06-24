@@ -1,0 +1,40 @@
+# STM32CubeIDE build output
+Stm32g431/Debug/
+Stm32g431/Release/
+Stm32g431/*.elf
+Stm32g431/*.bin
+Stm32g431/*.map
+Stm32g431/*.list
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# Python virtual env
+ev/venv/
+ev/.venv/
+venv/
+
+# Settings file (có thể chứa thông số riêng)
+ev_settings.json
+
+# Temp files from conversion script
+TaiLieu_FOC_PMSM.html
+convert_pdf.py
+test.mmd
+test.png
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.user
